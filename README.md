@@ -29,6 +29,7 @@ SimEcoEvo/
 
 ```
 ### Development Diary
+```Text
 Nov 16 Browsed through the handout and tried to understand it. Started to set up github repository and linked it to vscode.
 Nov 18 Built the structure for part 1 based on pseudocode.
 Nov 19 Set up HPC intercept and tried to fill up part1_HPC code.
@@ -45,6 +46,7 @@ Dec 5 Built code for community based on part2 code.
 Dec 6 Rethought about the model setting of part3, since the outcome looked weired.
 Dec 8 Improve the habitat loss mechanism and community dynamics.
 Dec 9 Just realised I should have been pushing my changes to GitHub as I went along, instead of saving everything for one big upload. Now I'm yelling while trying to push everything all at once. 😭
+```
 
 ### Part 1: Stochastic Demographic Population Model
 This is to utilize Stochastic Demographic Population Model to 
