@@ -1,0 +1,44 @@
+Warning message:
+No function found for Rcpp::export attribute at file70563f3487ff.cpp:5 
+Starting replicate 10
+Random | loss = 0 | immediate S = 815 | final S = 581
+Random | loss = 0.05 | immediate S = 815 | final S = 586
+Random | loss = 0.1 | immediate S = 813 | final S = 556
+Random | loss = 0.15 | immediate S = 813 | final S = 551
+Random | loss = 0.2 | immediate S = 813 | final S = 540
+Random | loss = 0.25 | immediate S = 813 | final S = 515
+Random | loss = 0.3 | immediate S = 813 | final S = 512
+Random | loss = 0.35 | immediate S = 813 | final S = 499
+Random | loss = 0.4 | immediate S = 813 | final S = 484
+Random | loss = 0.45 | immediate S = 813 | final S = 473
+Random | loss = 0.5 | immediate S = 813 | final S = 449
+Random | loss = 0.55 | immediate S = 812 | final S = 426
+Random | loss = 0.6 | immediate S = 812 | final S = 383
+Random | loss = 0.65 | immediate S = 811 | final S = 367
+Random | loss = 0.7 | immediate S = 811 | final S = 325
+Random | loss = 0.75 | immediate S = 811 | final S = 280
+Random | loss = 0.8 | immediate S = 810 | final S = 232
+Random | loss = 0.85 | immediate S = 808 | final S = 200
+Random | loss = 0.9 | immediate S = 803 | final S = 146
+Random | loss = 0.95 | immediate S = 792 | final S = 72
+Clustered | loss = 0 | immediate S = 815 | final S = 572
+Clustered | loss = 0.05 | immediate S = 815 | final S = 561
+Clustered | loss = 0.1 | immediate S = 815 | final S = 551
+Clustered | loss = 0.15 | immediate S = 815 | final S = 534
+Clustered | loss = 0.2 | immediate S = 815 | final S = 542
+Clustered | loss = 0.25 | immediate S = 814 | final S = 503
+Clustered | loss = 0.3 | immediate S = 814 | final S = 510
+Clustered | loss = 0.35 | immediate S = 814 | final S = 491
+Clustered | loss = 0.4 | immediate S = 814 | final S = 472
+Clustered | loss = 0.45 | immediate S = 814 | final S = 463
+Clustered | loss = 0.5 | immediate S = 814 | final S = 433
+Clustered | loss = 0.55 | immediate S = 814 | final S = 400
+Clustered | loss = 0.6 | immediate S = 814 | final S = 361
+Clustered | loss = 0.65 | immediate S = 812 | final S = 334
+Clustered | loss = 0.7 | immediate S = 812 | final S = 309
+Clustered | loss = 0.75 | immediate S = 812 | final S = 268
+Clustered | loss = 0.8 | immediate S = 810 | final S = 229
+Clustered | loss = 0.85 | immediate S = 808 | final S = 183
+Clustered | loss = 0.9 | immediate S = 801 | final S = 131
+Clustered | loss = 0.95 | immediate S = 792 | final S = 72
+Completed requested replicate(s). Results saved in: results/part3

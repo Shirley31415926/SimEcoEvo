@@ -1,0 +1,23 @@
+Job started: Wed 25 Nov 18:09:33 GMT 2026
+Job ID: 27081[19].pbs-8
+Array index: 19
+Starting HPC job: 19 
+Simulations per initial size: 40 
+Time steps: 120 
+Job 19 - completed 20 of 160 simulations
+Job 19 - completed 40 of 160 simulations
+Job 19 - completed 60 of 160 simulations
+Job 19 - completed 80 of 160 simulations
+Job 19 - completed 100 of 160 simulations
+Job 19 - completed 120 of 160 simulations
+Job 19 - completed 140 of 160 simulations
+Job 19 - completed 160 of 160 simulations
+
+HPC job 19 completed successfully.
+Results saved to: results/part1/hpc/part1_hpc_job_19.RData 
+  initial_population extinct
+1                  3   0.425
+2                 10   0.050
+3                 30   0.000
+4                100   0.000
+Job finished: Wed 25 Nov 18:09:49 GMT 2026
