@@ -12,7 +12,6 @@
 #           sequentially; each offspring replaces one random resident
 #           in its destination subcommunity.
 # ============================================================
-
 if (!requireNamespace("Rcpp", quietly = TRUE)) {
   stop("Package 'Rcpp' is required. Install it with install.packages('Rcpp').")
 }
@@ -36,8 +35,6 @@ IntegerMatrix update_sd_torus_cpp(
     double lambda,
     int window_radius
 ) {
-
-    // 在这里保留你原来的整个 C++ 函数内部代码
 }
 ')
 
@@ -70,7 +67,7 @@ apply_habitat_loss <- function(community, habitat) {
 }
 
 simulate_community <- function(community, habitat,
-                               n_generations = 1000,
+                               n_generations = 10000, #change to 1000 for pilot
                                lambda = 0.8,
                                window_radius = 5,
                                record_every = 10) {

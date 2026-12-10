@@ -4,8 +4,8 @@
 # Random: mu = 1; Clustered: mu = 5
 # Toroidal distances are used on the 20 x 20 landscape.
 # ============================================================
-
-torus_distance <- function(cell_a, cell_b, nrow = 20, ncol = 20) {
+# torus boundary: continuous wrapping in both row and column directions.
+torus_distance <- function(cell_a, cell_b, nrow = 20, ncol = 20) { 
   ra <- ((cell_a - 1) %% nrow) + 1
   ca <- ((cell_a - 1) %/% nrow) + 1
   rb <- ((cell_b - 1) %% nrow) + 1
