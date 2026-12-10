@@ -40,9 +40,9 @@ window_radius <- 5
 record_every <- 10
 
 # Maximum number of pristine generations.
-# Start with 1000 for a local pilot.
+# Start with 13000 for a local pilot.
 # Increase after inspecting the trajectory.
-max_pristine_iterations <- 1000
+max_pristine_iterations <- 13000
 
 # Stability assessment
 stability_window <- 500
@@ -54,7 +54,7 @@ slope_tolerance <- 0.02
 required_stable_windows <- 3
 
 # Reproducibility
-random_seed <- 20261209
+random_seed <- 20261210
 set.seed(random_seed)
 
 
@@ -98,7 +98,7 @@ output_diagnostic <- file.path(
 # 3. LOAD MODEL FUNCTIONS
 # ============================================================
 
-source("code/Community.R")
+source("code/Community_fixed.R")
 
 stopifnot(
   exists("initialise_pristine_community"),
