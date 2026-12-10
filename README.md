@@ -242,4 +242,5 @@ After that I kept writing the essay and let the computer run the burin script. N
 I find out that my diary doesn't meet the requirement as well (yelling 😭, why do I put the mark scheme the last part to read after all the things have been done). I check the browser records and AI chat records to rethink of what I did, then add enough information of diary to meet the requirements (It's absolutely not like a real diary, but I don't know another way to make it right). 
 Pristine burn-in finally reached the predefined quasi-stability criterion at generation 12,200. Landscape richness decreased from 1,000 to 127 species before reaching the selected baseline.
 This changed my earlier assumption that the model could not reach stability within the available simulation period.
+Upload the assignment pdf with original plots given the time limitation. Will rerun the model which reach stabilization in HPC later.
 ```
