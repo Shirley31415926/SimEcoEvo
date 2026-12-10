@@ -15,7 +15,7 @@ files <- list.files(
 if (length(files) == 0) stop("No replicate CSV files found in results/part3.")
 
 all_results <- do.call(rbind, lapply(files, read.csv))
-all_results$extinction_depth <-
+all_results$extinction_debt <-
   all_results$immediate_species_richness -
   all_results$richness_after_1000_iterations
 
@@ -38,7 +38,7 @@ n_table <- aggregate(
   FUN = length
 )
 extinction_table <- aggregate(
-  extinction_depth ~ configuration + habitat_loss_percent,
+  extinction_debt ~ configuration + habitat_loss_percent,
   data = all_results,
   FUN = function(x) c(mean = mean(x), sd = sd(x), n = length(x))
 )
@@ -69,11 +69,11 @@ summary_table$se_post_1000 <- summary_table$sd_post_1000_richness /
 summary_table <- summary_table[order(summary_table$configuration,
                                      summary_table$habitat_loss_percent), ]
 
-extinction_stats <- as.matrix(extinction_table$extinction_depth)
-extinction_table$mean_extinction_depth <- extinction_stats[, "mean"]
-extinction_table$se_extinction_depth <- extinction_stats[, "sd"] /
+extinction_stats <- as.matrix(extinction_table$extinction_debt)
+extinction_table$mean_extinction_debt <- extinction_stats[, "mean"]
+extinction_table$se_extinction_debt <- extinction_stats[, "sd"] /
   sqrt(extinction_stats[, "n"])
-extinction_table$extinction_depth <- NULL
+extinction_table$extinction_debt <- NULL
 extinction_table <- extinction_table[
   order(extinction_table$configuration,
         extinction_table$habitat_loss_percent),
@@ -90,7 +90,7 @@ write.csv(
   row.names = FALSE
 )
 
-# Panel A: original richness plot. Panel B: extinction depth.
+# Panel A: original richness plot. Panel B: extinction debt.
 # Arrange the two panels vertically and save on A4 paper (portrait).
 pdf(file.path(out_dir, "Part3_Plot.pdf"), width = 8.27, height = 11.69)
 oldpar <- par(no.readonly = TRUE)
@@ -141,10 +141,10 @@ legend("bottomleft", inset = c(0.02, 0.02),
        pch = 16, lwd = 2, bty = "n")
 
 extinction_range <- range(
-  c(extinction_table$mean_extinction_depth -
-      extinction_table$se_extinction_depth,
-    extinction_table$mean_extinction_depth +
-      extinction_table$se_extinction_depth),
+  c(extinction_table$mean_extinction_debt -
+      extinction_table$se_extinction_debt,
+    extinction_table$mean_extinction_debt +
+      extinction_table$se_extinction_debt),
   na.rm = TRUE
 )
 extinction_pad <- max(diff(extinction_range) * 0.1, 1)
@@ -152,8 +152,8 @@ plot(NA, xlim = c(0, 100),
      ylim = c(extinction_range[1] - extinction_pad,
               extinction_range[2] + extinction_pad),
      xaxt = "n", yaxt = "n",
-     xlab = "Habitat loss (%)", ylab = "Extinction depth",
-     main = "b) Extinction depth", las = 1,
+     xlab = "Habitat loss (%)", ylab = "Extinction debt",
+     main = "b) Extinction debt", las = 1,
      cex.lab = 1.15, cex.axis = 1.0, cex.main = 1.15)
 axis(1, at = seq(0, 100, by = 25))
 axis(2, las = 1)
@@ -162,12 +162,12 @@ for (i in seq_along(configs)) {
     extinction_table$configuration == configs[i],
   ]
   d <- d[order(d$habitat_loss_percent), ]
-  lines(d$habitat_loss_percent, d$mean_extinction_depth,
+  lines(d$habitat_loss_percent, d$mean_extinction_debt,
         type = "b", pch = 16, lwd = 2, col = line_cols[i])
   arrows(d$habitat_loss_percent,
-         d$mean_extinction_depth - d$se_extinction_depth,
+         d$mean_extinction_debt - d$se_extinction_debt,
          d$habitat_loss_percent,
-         d$mean_extinction_depth + d$se_extinction_depth,
+         d$mean_extinction_debt + d$se_extinction_debt,
          angle = 90, code = 3, length = 0.035, col = line_cols[i])
 }
 legend("topleft", legend = configs, col = line_cols,
