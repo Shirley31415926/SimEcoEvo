@@ -240,4 +240,6 @@ Dec 10 Generated the second plot: extinction debt and ran the brunin script.
 I found out the 1000 was not enought for the community to reach stability, so I changed it to 10000 time steps. I quickly modify the README.md file according to the handout requirements.
 After that I kept writing the essay and let the computer run the burin script. Not sure if I have enough time to rerun the part3 script after burnin, so I put the original chart in it just in case.
 I find out that my diary doesn't meet the requirement as well (yelling 😭, why do I put the mark scheme the last part to read after all the things have been done). I check the browser records and AI chat records to rethink of what I did, then add enough information of diary to meet the requirements (It's absolutely not like a real diary, but I don't know another way to make it right). 
+Pristine burn-in finally reached the predefined quasi-stability criterion at generation 12,200. Landscape richness decreased from 1,000 to 127 species before reaching the selected baseline.
+This changed my earlier assumption that the model could not reach stability within the available simulation period.
 ```
