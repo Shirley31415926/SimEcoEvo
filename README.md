@@ -187,7 +187,8 @@ SimEcoEvo/
 │   └── part3/
 │       ├── [sample .e files]
 │       └── [sample .o files]
-└── results/                       
+└── results/  
+    ├── Assignment_HabitatLoss.pdf                
     ├── part1/
     ├── part2/
     └── part3/
