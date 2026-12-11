@@ -186,7 +186,7 @@ SimEcoEvo/
 │   │   └── [sample .o files]
 │   └── part3/
 │       ├── [sample .e files]
-│       └── [sample .o files]
+│       └── [sample .o files] #(Here .e and .o files are combined)
 └── results/  
     ├── Assignment_HabitatLoss.pdf                
     ├── part1/
@@ -244,4 +244,6 @@ I find out that my diary doesn't meet the requirement as well (yelling 😭, why
 Pristine burn-in finally reached the predefined quasi-stability criterion at generation 12,200. Landscape richness decreased from 1,000 to 127 species before reaching the selected baseline.
 This changed my earlier assumption that the model could not reach stability within the available simulation period.
 Upload the assignment pdf with original plots given the time limitation. Will rerun the model which reach stabilization in HPC later.
+
+Dec 11 Final submit the README and run the 13000 iteration hpc but the results are not added since the interesting fingding is similar to the original one.
 ```
